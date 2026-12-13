@@ -111,3 +111,5 @@
 - 修改：按用户反馈，将主视频和搜救视频最大宽度从1536px缩为居中1100px；六栋楼探索视频在桌面恢复双栏、间距30px，900px及以下保留单栏；保留现有放大字体、论文Abstract、精简文案及视频文件。更新CSS版本参数。
 - 验证：1920×1080与1440×1080下实测主视频/搜救窗口均1100px，探索视频双栏、单卡宽753/657px，摘要仍24px；390px下单栏354px，无横向溢出。已目视检查1920截图，git diff --check通过。仅改HTML/CSS，未重跑媒体解码、机器人或完整播放器测试。
 - 产物与保留：定向布局检查及截图存SSD /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/compact-videos-20261213/；保留本批修改和日志，部署随后补记。
+
+- 发布完成：提交af15271e5a6b701cd620b4d5d24c265821411a12，Pages工作流 https://github.com/zhechen003/Quad-Explorer/actions/runs/49113497108 成功；线上1920/1440/390px定向布局复测全部通过，尺寸/双栏/手机单栏与本地一致，无横向溢出；保留已发布版本，线上截图及verification.json存同目录live/。
