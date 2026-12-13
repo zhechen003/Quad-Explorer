@@ -121,3 +121,5 @@
 - 修改：直接从用户指定原文件转为H.264/yuv420p网页版本 website/video/lanweilou_final5_web_h264.mp4，保留2560×1080、30fps、4351帧及原AAC音轨，启用faststart；输出28651263字节。只将搜救播放器的行内和全屏URL改为新文件，并加新版本参数；原输入及其既有网页副本、其他视频、布局、播放器脚本不改。
 - 验证：新文件完整解码无错误，分辨率/帧率/帧数与源文件完全一致，视频轨时长145.033333秒一致，AAC流SHA256一致；git diff --check通过。Chrome真实播放到25.179和27.196秒，解码帧数765→820，宽高2560×1080，两时刻画面像素SHA256不同，证明画面持续更新。初次用seek截帧在本地简单HTTP服务器中回到了片头，已改为快放推进至25秒再恢复原速，最终截图时间和场景检查通过。
 - 产物与保留：输入不覆盖，新网页文件在SSD网站仓库；before.json、media-verification.json、motion-verification.json、两帧截图及定向检查脚本保存 /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/rescue-playback-20261213/。保留本次修改与日志，线上发布随后补记；没有机器人/仿真测试或新搜救实验。
+
+- 已发布并验证：提交426783481a59e9ec2d544c0d1c4ce7cd1c6a65d7，Pages工作流 https://github.com/zhechen003/Quad-Explorer/actions/runs/49114523406 成功。公开页面搜救播放器已实际请求新H.264文件；25.194→27.213秒解码帧772→821，视频宽高2560×1080，两帧画面像素哈希不同且无网页异常，证实线上画面持续变化。结果与两帧截图保存在同目录live/；保留已发布修复。
