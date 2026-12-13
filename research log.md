@@ -104,3 +104,10 @@
 - 产物与保留：制作脚本、check.cjs、verification.json及页面截图存SSD /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/abstract-readable-20261213/；网站仓库 /home/ubuntu/ssd1/boundary_map_artifacts/workspaces/Quad-Explorer/。保留本批修改和日志，发布结果随后补记。
 
 - 已发布并验证：网站提交7bf9e830d2d19f8d2e41cf349adb07ded7ed3466，Pages工作流 https://github.com/zhechen003/Quad-Explorer/actions/runs/49113078925 成功；公开页面1920/1440/390px摘要原文、说明/建筑名称移除、至少20px桌面网页文字、单列大视频、图片、导航和实际播放全部通过，结果与截图存同目录live/。保留已发布修改及本日志。
+
+
+## 2026-12-13 — 缩小视频窗口并恢复探索视频双栏
+
+- 修改：按用户反馈，将主视频和搜救视频最大宽度从1536px缩为居中1100px；六栋楼探索视频在桌面恢复双栏、间距30px，900px及以下保留单栏；保留现有放大字体、论文Abstract、精简文案及视频文件。更新CSS版本参数。
+- 验证：1920×1080与1440×1080下实测主视频/搜救窗口均1100px，探索视频双栏、单卡宽753/657px，摘要仍24px；390px下单栏354px，无横向溢出。已目视检查1920截图，git diff --check通过。仅改HTML/CSS，未重跑媒体解码、机器人或完整播放器测试。
+- 产物与保留：定向布局检查及截图存SSD /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/compact-videos-20261213/；保留本批修改和日志，部署随后补记。

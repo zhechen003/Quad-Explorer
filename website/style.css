@@ -847,7 +847,7 @@ h2 {
   }
 }
 
-/* Readable paper content and full-width experiment videos. */
+/* Readable paper content and compact video layout. */
 :root {
   font-size:20px;
 }
@@ -887,8 +887,8 @@ h2 {
   color:var(--ink);
 }
 .video-grid {
-  grid-template-columns:minmax(0,1fr);
-  gap:38px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:30px;
 }
 .card-heading {
   padding:24px 30px;
@@ -920,8 +920,9 @@ h2 {
 .settings-grid dd {
   font-size:24px;
 }
-.rescue-film {
-  max-width:none;
+.main-film,.rescue-film {
+  max-width:1100px;
+  margin-inline:auto;
 }
 @media(min-width:1600px) {
   .container {
@@ -958,6 +959,9 @@ h2 {
   .settings-grid {
     grid-template-columns:1fr;
     gap:24px;
+  }
+  .video-grid {
+    grid-template-columns:minmax(0,1fr);
   }
 }
 @media(max-width:650px) {
