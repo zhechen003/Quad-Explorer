@@ -78,3 +78,5 @@
 - 位置与保留：实际网站仓库 /home/ubuntu/ssd1/boundary_map_artifacts/workspaces/Quad-Explorer/，静态内容 website/；制作脚本、原设计复用记录、面板、抽帧、桌面/手机截图及 page-verification.json / media-verification.json / sidebar-render-results.json 均保存在 SSD /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/redesign-20261213/。保留本批修改和产物，公开网站部署待完成后补记。
 
 - 发布分批记录：Update Building 1 video sidebar to match paper；该批文件已通过上列本地播放/媒体验证，随对应日志提交到网站准备分支，待全部媒体推送后统一发布。
+
+- 发布分批记录：Update Building 2 video sidebar to match paper；该批文件已通过上列本地播放/媒体验证，随对应日志提交到网站准备分支，待全部媒体推送后统一发布。
