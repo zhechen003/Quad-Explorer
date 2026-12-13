@@ -69,7 +69,7 @@ figure,p,h1,h2,h3,dl,dd {
   gap:32px;
 }
 .wordmark {
-  font-size:19px;
+  font-size:20px;
   letter-spacing:-.6px;
   font-weight:700;
   display:flex;
@@ -84,7 +84,7 @@ figure,p,h1,h2,h3,dl,dd {
 .nav-links {
   display:flex;
   gap:28px;
-  font-size:13px;
+  font-size:20px;
   font-weight:500;
   color:var(--muted);
 }
@@ -148,7 +148,7 @@ h1 {
   border-radius:6px;
   background:white;
   padding:9px 15px;
-  font-size:13px;
+  font-size:20px;
   font-weight:600;
 }
 .resource-link svg {
@@ -160,7 +160,7 @@ h1 {
   background:#eff2ec;
 }
 .pending-note {
-  font-size:10px;
+  font-size:20px;
   font-weight:400;
   color:#69756f;
 }
@@ -171,7 +171,7 @@ h1 {
   column-gap:20px;
   row-gap:9px;
   margin:26px auto 10px;
-  font-size:15px;
+  font-size:20px;
   font-weight:500;
 }
 sup {
@@ -180,7 +180,7 @@ sup {
   margin-left:2px;
 }
 .affiliation {
-  font-size:13px;
+  font-size:20px;
   color:var(--muted);
 }
 .affiliation-divider {
@@ -188,7 +188,7 @@ sup {
   color:#acb5ae;
 }
 .correspondence {
-  font-size:11px;
+  font-size:20px;
   color:var(--muted);
   margin-top:9px;
 }
@@ -228,7 +228,7 @@ sup {
   justify-content:center;
   gap:12px;
   color:#fff;
-  font-size:12px;
+  font-size:20px;
   font-weight:500;
   letter-spacing:.5px;
   text-shadow:0 1px 5px #000;
@@ -249,7 +249,7 @@ sup {
 }
 .video-feedback {
   padding:10px 14px;
-  font-size:12px;
+  font-size:20px;
   background:#edf2ee;
   border:1px solid var(--line);
   display:flex;
@@ -269,7 +269,7 @@ figcaption {
   justify-content:space-between;
   gap:20px;
   padding-top:15px;
-  font-size:12px;
+  font-size:20px;
   color:var(--muted);
   line-height:1.6;
 }
@@ -310,7 +310,7 @@ figcaption a {
 .highlights span {
   display:block;
   margin-top:8px;
-  font-size:12px;
+  font-size:20px;
   color:var(--muted);
 }
 .section {
@@ -335,7 +335,7 @@ h2 {
   text-wrap:balance;
 }
 .section-description {
-  font-size:14px;
+  font-size:20px;
   color:var(--muted);
   line-height:1.85;
   max-width:400px;
@@ -344,7 +344,7 @@ h2 {
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:60px;
-  font-size:15px;
+  font-size:20px;
   line-height:1.9;
   color:#526269;
 }
@@ -382,14 +382,14 @@ h2 {
   color:var(--accent);
 }
 .method-steps h3 {
-  font-size:18px;
+  font-size:20px;
   letter-spacing:-.3px;
   font-weight:500;
   margin:10px 0;
 }
 .method-steps p {
   color:var(--muted);
-  font-size:13px;
+  font-size:20px;
   line-height:1.8;
 }
 .experiment-settings {
@@ -415,14 +415,14 @@ h2 {
   flex:1;
 }
 .settings-grid dt {
-  font-size:10px;
+  font-size:20px;
   text-transform:uppercase;
   letter-spacing:.8px;
   color:var(--muted);
   margin-bottom:7px;
 }
 .settings-grid dd {
-  font-size:13px;
+  font-size:20px;
   font-weight:500;
 }
 .video-grid {
@@ -446,7 +446,7 @@ h2 {
   display:flex;
   gap:13px;
   align-items:center;
-  font-size:17px;
+  font-size:20px;
   font-weight:550;
   letter-spacing:-.3px;
 }
@@ -455,7 +455,7 @@ h2 {
   color:var(--accent);
 }
 .floor-tag {
-  font-size:10px;
+  font-size:20px;
   color:var(--muted);
   padding:4px 8px;
   background:#eff3ee;
@@ -467,22 +467,22 @@ h2 {
 .building-card .play-icon {
   width:46px;
   height:46px;
-  font-size:14px;
+  font-size:20px;
 }
 .building-card .video-start {
-  font-size:10px;
+  font-size:20px;
   gap:7px;
 }
 .card-body {
   padding:19px 21px 0;
 }
 .building-place {
-  font-size:11px;
+  font-size:20px;
   color:var(--accent);
   letter-spacing:.3px;
 }
 .building-description {
-  font-size:13px;
+  font-size:20px;
   line-height:1.7;
   margin-top:8px;
   min-height:44px;
@@ -495,19 +495,19 @@ h2 {
   margin-block:21px;
 }
 .building-metrics dt {
-  font-size:10px;
+  font-size:20px;
   color:var(--muted);
   margin-bottom:7px;
 }
 .building-metrics dd {
-  font-size:19px;
+  font-size:20px;
   letter-spacing:-.5px;
   font-variant-numeric:tabular-nums;
   font-weight:500;
   white-space:nowrap;
 }
 .building-metrics dd span {
-  font-size:11px;
+  font-size:20px;
   color:var(--muted);
   letter-spacing:0;
 }
@@ -517,7 +517,7 @@ h2 {
   display:flex;
   justify-content:space-between;
   gap:10px;
-  font-size:10px;
+  font-size:20px;
   color:var(--muted);
 }
 .card-foot a {
@@ -531,7 +531,7 @@ h2 {
 .rescue-copy {
   max-width:750px;
   line-height:1.85;
-  font-size:15px;
+  font-size:20px;
   color:#526269;
   margin-bottom:30px;
 }
@@ -548,17 +548,17 @@ h2 {
   justify-content:space-between;
   gap:20px;
   padding-block:38px;
-  font-size:12px;
+  font-size:20px;
   color:var(--muted);
 }
 .footer-brand {
-  font-size:17px;
+  font-size:20px;
   letter-spacing:-.5px;
   color:var(--ink);
   font-weight:600;
 }
 .site-footer p {
-  font-size:11px;
+  font-size:20px;
   margin-top:8px;
 }
 @media(min-width:1600px) {
@@ -572,7 +572,7 @@ h2 {
   }
   .nav-links {
     gap:18px;
-    font-size:12px;
+    font-size:20px;
   }
   .hero {
     padding-top:55px;
@@ -602,10 +602,10 @@ h2 {
     gap:18px;
   }
   .building-metrics dd {
-    font-size:16px;
+    font-size:20px;
   }
   .card-foot {
-    font-size:9px;
+    font-size:20px;
   }
   .card-body {
     padding-inline:16px;
@@ -634,13 +634,13 @@ h2 {
   }
   .nav-links {
     gap:20px;
-    font-size:11px;
+    font-size:16px;
   }
   .hero {
     padding-top:39px;
   }
   .hero>.eyebrow {
-    font-size:9px;
+    font-size:16px;
     letter-spacing:1px;
   }
   .project-name {
@@ -658,27 +658,27 @@ h2 {
     margin-top:23px;
   }
   .resource-link {
-    font-size:11px;
+    font-size:16px;
     padding:8px 11px;
     gap:6px;
     min-height:36px;
   }
   .pending-note {
-    font-size:9px;
+    font-size:16px;
   }
   .authors {
-    font-size:13px;
+    font-size:16px;
     column-gap:16px;
     row-gap:10px;
     margin-top:24px;
     max-width:330px;
   }
   .affiliation {
-    font-size:11px;
+    font-size:16px;
     line-height:1.8;
   }
   .correspondence {
-    font-size:10px;
+    font-size:16px;
   }
   .main-film {
     margin-top:27px;
@@ -692,16 +692,16 @@ h2 {
     font-size:16px;
   }
   .video-start {
-    font-size:10px;
+    font-size:16px;
     gap:8px;
   }
   figcaption {
-    font-size:10px;
+    font-size:16px;
     gap:10px;
     align-items:start;
   }
   figcaption a {
-    font-size:10px;
+    font-size:16px;
   }
   .main-film figcaption>span {
     max-width:230px;
@@ -722,7 +722,7 @@ h2 {
     font-size:26px;
   }
   .highlights span {
-    font-size:10px;
+    font-size:16px;
   }
   .section {
     padding-block:47px;
@@ -733,7 +733,7 @@ h2 {
     margin-bottom:25px;
   }
   .section-heading .eyebrow {
-    font-size:10px;
+    font-size:16px;
     margin-bottom:12px;
   }
   h2 {
@@ -741,14 +741,14 @@ h2 {
     letter-spacing:-1px;
   }
   .section-description {
-    font-size:13px;
+    font-size:16px;
     line-height:1.8;
     max-width:none;
   }
   .overview-copy {
     grid-template-columns:1fr;
     gap:17px;
-    font-size:14px;
+    font-size:16px;
     line-height:1.85;
   }
   .pipeline {
@@ -756,12 +756,12 @@ h2 {
     border-radius:8px;
   }
   .pipeline figcaption {
-    font-size:9px;
+    font-size:16px;
     margin-top:10px;
     padding-top:11px;
   }
   .pipeline figcaption a {
-    font-size:9px;
+    font-size:16px;
   }
   .method-steps {
     grid-template-columns:1fr;
@@ -781,7 +781,7 @@ h2 {
     margin:7px 0;
   }
   .method-steps p {
-    font-size:13px;
+    font-size:16px;
   }
   .experiment-settings {
     align-items:start;
@@ -798,11 +798,11 @@ h2 {
     gap:15px;
   }
   .settings-grid dt {
-    font-size:9px;
+    font-size:16px;
     margin-bottom:4px;
   }
   .settings-grid dd {
-    font-size:13px;
+    font-size:16px;
   }
   .video-grid {
     grid-template-columns:1fr;
@@ -819,19 +819,19 @@ h2 {
   }
   .building-description {
     min-height:0;
-    font-size:12px;
+    font-size:16px;
   }
   .building-metrics dd {
     font-size:18px;
   }
   .building-metrics dt {
-    font-size:9px;
+    font-size:16px;
   }
   .card-foot {
-    font-size:9px;
+    font-size:16px;
   }
   .rescue-copy {
-    font-size:14px;
+    font-size:16px;
     margin-bottom:24px;
   }
   .rescue-film figcaption {
@@ -840,9 +840,193 @@ h2 {
   }
   .site-footer {
     padding-block:28px;
-    font-size:10px;
+    font-size:16px;
   }
   .site-footer p {
-    font-size:10px;
+    font-size:16px;
+  }
+}
+
+/* Readable paper content and full-width experiment videos. */
+:root {
+  font-size:20px;
+}
+.container {
+  width:min(1536px,calc(100% - 96px));
+}
+.hero {
+  padding-top:52px;
+}
+.project-subtitle {
+  max-width:1250px;
+  font-size:36px;
+}
+.authors {
+  font-size:24px;
+  column-gap:28px;
+}
+.affiliation {
+  font-size:22px;
+}
+.resource-link {
+  min-height:48px;
+  padding:11px 18px;
+}
+.section-heading {
+  display:block;
+}
+h2 {
+  max-width:none;
+  font-size:48px;
+}
+.abstract-copy {
+  max-width:1320px;
+  margin:30px auto 0;
+  font-size:24px;
+  line-height:1.85;
+  color:var(--ink);
+}
+.video-grid {
+  grid-template-columns:minmax(0,1fr);
+  gap:38px;
+}
+.card-heading {
+  padding:24px 30px;
+}
+.card-heading h3 {
+  font-size:30px;
+}
+.building-card .play-icon {
+  width:70px;
+  height:70px;
+  font-size:24px;
+}
+.card-body {
+  padding:0 30px;
+}
+.building-metrics {
+  margin-block:28px;
+  gap:30px;
+}
+.building-metrics dd {
+  font-size:30px;
+}
+.card-foot {
+  padding-block:20px;
+}
+.experiment-settings {
+  padding:28px 30px;
+}
+.settings-grid dd {
+  font-size:24px;
+}
+.rescue-film {
+  max-width:none;
+}
+@media(min-width:1600px) {
+  .container {
+    width:min(1536px,calc(100% - 160px));
+  }
+}
+@media(max-width:900px) {
+  .container {
+    width:calc(100% - 48px);
+  }
+  .navigation {
+    height:auto;
+    min-height:90px;
+    flex-wrap:wrap;
+    justify-content:center;
+    padding-block:20px;
+    gap:20px;
+  }
+  .project-subtitle {
+    font-size:28px;
+  }
+  .authors {
+    font-size:20px;
+  }
+  .affiliation {
+    font-size:20px;
+  }
+  h2 {
+    font-size:38px;
+  }
+  .abstract-copy {
+    font-size:21px;
+  }
+  .settings-grid {
+    grid-template-columns:1fr;
+    gap:24px;
+  }
+}
+@media(max-width:650px) {
+  .container {
+    width:calc(100% - 36px);
+  }
+  .nav-links {
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:16px;
+  }
+  .hero {
+    padding-top:28px;
+  }
+  .project-subtitle {
+    font-size:24px;
+  }
+  .authors {
+    font-size:18px;
+    gap:14px 18px;
+  }
+  .affiliation {
+    font-size:18px;
+  }
+  .resource-link {
+    font-size:18px;
+    padding:10px 13px;
+  }
+  .pending-note {
+    font-size:16px;
+  }
+  h2 {
+    font-size:34px;
+  }
+  .abstract-copy {
+    font-size:20px;
+    line-height:1.8;
+    margin-top:22px;
+  }
+  .card-heading {
+    padding:20px;
+  }
+  .card-heading h3 {
+    font-size:26px;
+  }
+  .card-body {
+    padding-inline:20px;
+  }
+  .building-metrics {
+    grid-template-columns:1fr;
+    gap:22px;
+    margin-block:24px;
+  }
+  .building-metrics dt {
+    font-size:18px;
+  }
+  .building-metrics dd {
+    font-size:28px;
+  }
+  .building-metrics dd span {
+    font-size:20px;
+  }
+  .card-foot {
+    flex-direction:column;
+    gap:15px;
+    font-size:18px;
+  }
+  .site-footer {
+    align-items:start;
+    flex-direction:column;
   }
 }

@@ -1,132 +1,130 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8f5">
-  <meta name="description" content="Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments. Project videos, system overview, and real-world experiments across six multi-floor buildings.">
-  <meta name="author" content="Zhe Chen, Han Zheng, Yifan Zhang, Yudong Huang, Ming Yang, Tong Qin">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments">
-  <meta property="og:description" content="Voxel-centric autonomous exploration for quadrupedal search and rescue. Watch the system in action.">
-  <meta property="og:image" content="https://zhechen003.github.io/Quad-Explorer/assets/overview.jpg">
-  <title>Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=paper-20261213">
-  <script src="script.js?v=paper-20261213" defer></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f7f8f5" name="theme-color"/>
+<meta content="Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments. Project videos, system overview, and real-world experiments across six multi-floor buildings." name="description"/>
+<meta content="Zhe Chen, Han Zheng, Yifan Zhang, Yudong Huang, Ming Yang, Tong Qin" name="author"/>
+<meta content="website" property="og:type"/>
+<meta content="Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments" property="og:title"/>
+<meta content="Voxel-centric autonomous exploration for quadrupedal search and rescue. Watch the system in action." property="og:description"/>
+<meta content="https://zhechen003.github.io/Quad-Explorer/assets/overview.jpg" property="og:image"/>
+<title>Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments</title>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="style.css?v=abstract-readable-20261213" rel="stylesheet"/>
+<script defer="" src="script.js?v=paper-20261213"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><nav class="container navigation" aria-label="Main navigation">
-    <a class="wordmark" href="#main"><svg class="brand-mark" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="m14 2 11 6.5v11L14 26 3 19.5v-11L14 2Z" stroke="currentColor" stroke-width="1.6"/><path d="m3 8.5 11 6.4 11-6.4M14 15v11M8.5 5.2l11 6.4v10.7" stroke="currentColor" stroke-width="1.6"/></svg>Quad-Explorer</a>
-    <div class="nav-links"><a href="#overview">Overview</a><a href="#method">Method</a><a href="#experiments">Experiments</a><a href="#rescue">Search &amp; rescue</a></div>
-  </nav></header>
-  <main id="main">
-    <section class="hero container" aria-labelledby="project-title">
-      <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Autonomous 3D exploration · Field robotics</p>
-      <h1 id="project-title"><span class="project-name">Quad-Explorer<span class="title-colon">:</span></span><span class="project-subtitle">A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments</span></h1>
-      <div class="resource-links" aria-label="Project resources">
-        <span class="resource-link resource-pending" aria-disabled="true">arXiv <span class="pending-note">Coming soon</span></span>
-        <a class="resource-link" href="https://github.com/zhechen003/Quad-Explorer" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.05c-3.06.66-3.71-1.3-3.71-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.19 3.2.91.1-.71.38-1.2.7-1.47-2.45-.28-5.03-1.23-5.03-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.13A10.5 10.5 0 0 1 12 6.3c.93 0 1.87.13 2.75.37 2.09-1.42 3.01-1.13 3.01-1.13.6 1.52.23 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.22-2.58 5.16-5.04 5.43.4.34.75 1.01.75 2.04v3.03c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>GitHub <span aria-hidden="true">↗</span></a>
-        <span class="resource-link resource-pending" aria-disabled="true">Bilibili <span class="pending-note">Coming soon</span></span>
-      </div>
-      <p class="authors"><span>Zhe Chen<sup>1</sup></span><span>Han Zheng<sup>1</sup></span><span>Yifan Zhang<sup>1</sup></span><span>Yudong Huang<sup>1</sup></span><span>Ming Yang<sup>1</sup></span><span>Tong Qin<sup>1,*</sup></span></p>
-      <p class="affiliation"><sup>1</sup> Shanghai Jiao Tong University <span class="affiliation-divider">/</span> Shanghai, China</p>
-      <p class="correspondence">* Corresponding author · <a href="mailto:qintong@sjtu.edu.cn">qintong@sjtu.edu.cn</a></p>
-      <figure class="experiment main-film" aria-labelledby="main-film-caption">
-        <div class="video-player">
-      <video playsinline preload="none" poster="assets/overview.jpg?v=paper-20261213" data-src="video/Quad-Explorer_v5_50MB_original_resolution.mp4?v=paper-20261213" data-hd-src="video/Quad-Explorer_v5_50MB_original_resolution.mp4?v=paper-20261213" aria-label="Quad-Explorer project overview"></video>
-      <button class="video-start" type="button" aria-label="Play Quad-Explorer project overview"><span class="play-icon" aria-hidden="true">▶</span><span>Play video</span></button>
-    </div>
-    <div class="video-feedback" hidden><span class="video-message" role="status" aria-live="polite"></span><button class="video-retry" type="button" hidden>Retry</button></div>
-        <figcaption id="main-film-caption"><span><strong>The system in action.</strong> From multi-floor exploration to search and rescue.</span><a href="video/Quad-Explorer_v5_50MB_original_resolution.mp4" target="_blank" rel="noopener">Open video ↗</a></figcaption>
-      </figure>
-      <div class="highlights" aria-label="Experiment highlights"><div><strong>06</strong><span>Real-world buildings</span></div><div><strong>3 floors</strong><span>Connected exploration</span></div><div><strong>1.28 km</strong><span>Longest exploration trajectory</span></div><div><strong>Onboard</strong><span>Mapping and planning</span></div></div>
-    </section>
-    <section class="overview container section" id="overview" aria-labelledby="overview-title">
-      <div class="section-heading"><div><p class="eyebrow">01 / The idea</p><h2 id="overview-title">Explore beyond a single floor.</h2></div><p class="section-description">One shared 3D representation, from observed geometry to reachable terrain and the next exploration target.</p></div>
-      <div class="overview-copy"><p>Quad-Explorer is a voxel-centric autonomous 3D exploration system for quadruped robots operating in complex unknown environments. It combines terrain-aware voxel mapping with reachability-guided global exploration planning to coordinate exploration across different elevations.</p><p>Environmental geometry, traversability, and reachability share a common 3D voxel map. Dual-source frontiers and working-band-guided task scheduling help the robot discover unknown terrain, revisit partially observed regions, and move between connected levels.</p></div>
-    </section>
-    <section class="method-section" id="method" aria-labelledby="method-title"><div class="container section">
-      <div class="section-heading"><div><p class="eyebrow">02 / How it works</p><h2 id="method-title">A voxel-centric exploration loop.</h2></div><p class="section-description">Terrain-aware mapping and global exploration planning operate on the same evolving map.</p></div>
-      <figure class="pipeline"><a href="assets/pipeline.jpg" target="_blank" rel="noopener" aria-label="Open full-size system pipeline diagram"><img src="assets/pipeline.jpg" alt="Quad-Explorer system pipeline: LiDAR and odometry feed terrain-aware voxel mapping, followed by reachability-guided global exploration planning and local motion execution." width="7144" height="2411" loading="lazy"></a><figcaption><span>System overview · Quad-Explorer</span><a href="assets/pipeline.jpg" target="_blank" rel="noopener">View full-size figure ↗</a></figcaption></figure>
-      <div class="method-steps"><div><span class="step-number">01</span><h3>Map the terrain</h3><p>Fuse geometry, terrain traversability, and directed reachability into a shared 3D voxel map.</p></div><div><span class="step-number">02</span><h3>Choose where to explore</h3><p>Generate spatial and observation frontiers, then schedule exploration within and across elevation bands.</p></div><div><span class="step-number">03</span><h3>Plan and move</h3><p>Search a global path along reachable terrain and execute local motion as new observations update the map.</p></div></div>
-    </div></section>
-    <section class="experiments container section" id="experiments" aria-labelledby="experiments-title">
-      <div class="section-heading"><div><p class="eyebrow">03 / Field experiments</p><h2 id="experiments-title">Six buildings. New ground at every level.</h2></div><p class="section-description">Real-world exploration across two- and three-floor environments. Building numbers and results follow the paper.</p></div>
-      <div class="experiment-settings"><span class="setup-label">Experimental platform</span><dl class="settings-grid"><div><dt>Robot</dt><dd>Unitree Go2-W</dd></div><div><dt>Onboard computer</dt><dd>Jetson Orin NX · 16 GB</dd></div><div><dt>LiDAR</dt><dd>Livox MID-360S</dd></div></dl></div>
-      <div class="video-grid"><article class="experiment building-card" aria-labelledby="building-1">
-      <div class="card-heading"><h3 id="building-1"><span class="building-number">01</span>Building 1</h3><span class="floor-tag">3 floors</span></div>
-      <div class="video-player">
-      <video playsinline preload="none" poster="assets/building_4_longbinlou.jpg?v=paper-20261213" data-src="video/preview/building_4_longbinlou.mp4?v=paper-20261213" data-hd-src="video/building_4_longbinlou.mp4?v=paper-20261213" aria-label="Building 1 exploration"></video>
-      <button class="video-start" type="button" aria-label="Play Building 1 exploration"><span class="play-icon" aria-hidden="true">▶</span><span>Play video</span></button>
-    </div>
-    <div class="video-feedback" hidden><span class="video-message" role="status" aria-live="polite"></span><button class="video-retry" type="button" hidden>Retry</button></div>
-      <div class="card-body"><p class="building-place">Longbin Building</p><p class="building-description">Our longest exploration: over a kilometre across three floors.</p>
-      <dl class="building-metrics"><div><dt>Trajectory</dt><dd>1,277.8<span> m</span></dd></div><div><dt>Exploration time</dt><dd>2,424<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>7,098.9<span> m³</span></dd></div></dl>
-      <div class="card-foot"><span>73.2 × 66.2 × 13.2 m</span><a href="video/building_4_longbinlou.mp4?v=paper-20261213" target="_blank" rel="noopener" aria-label="Open Building 1 full-resolution video">Open video ↗</a></div></div>
-    </article><article class="experiment building-card" aria-labelledby="building-2">
-      <div class="card-heading"><h3 id="building-2"><span class="building-number">02</span>Building 2</h3><span class="floor-tag">3 floors</span></div>
-      <div class="video-player">
-      <video playsinline preload="none" poster="assets/building_6_xiayuan.jpg?v=paper-20261213" data-src="video/preview/building_6_xiayuan.mp4?v=paper-20261213" data-hd-src="video/building_6_xiayuan.mp4?v=paper-20261213" aria-label="Building 2 exploration"></video>
-      <button class="video-start" type="button" aria-label="Play Building 2 exploration"><span class="play-icon" aria-hidden="true">▶</span><span>Play video</span></button>
-    </div>
-    <div class="video-feedback" hidden><span class="video-message" role="status" aria-live="polite"></span><button class="video-retry" type="button" hidden>Retry</button></div>
-      <div class="card-body"><p class="building-place">Xia Yuan</p><p class="building-description">Successive exploration across three connected floors.</p>
-      <dl class="building-metrics"><div><dt>Trajectory</dt><dd>896.0<span> m</span></dd></div><div><dt>Exploration time</dt><dd>1,629<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>4,390.5<span> m³</span></dd></div></dl>
-      <div class="card-foot"><span>59.7 × 58.5 × 11.0 m</span><a href="video/building_6_xiayuan.mp4?v=paper-20261213" target="_blank" rel="noopener" aria-label="Open Building 2 full-resolution video">Open video ↗</a></div></div>
-    </article><article class="experiment building-card" aria-labelledby="building-3">
-      <div class="card-heading"><h3 id="building-3"><span class="building-number">03</span>Building 3</h3><span class="floor-tag">3 floors</span></div>
-      <div class="video-player">
-      <video playsinline preload="none" poster="assets/building_3_dongzhongyuan.jpg?v=paper-20261213" data-src="video/preview/building_3_dongzhongyuan.mp4?v=paper-20261213" data-hd-src="video/building_3_dongzhongyuan.mp4?v=paper-20261213" aria-label="Building 3 exploration"></video>
-      <button class="video-start" type="button" aria-label="Play Building 3 exploration"><span class="play-icon" aria-hidden="true">▶</span><span>Play video</span></button>
-    </div>
-    <div class="video-feedback" hidden><span class="video-message" role="status" aria-live="polite"></span><button class="video-retry" type="button" hidden>Retry</button></div>
-      <div class="card-body"><p class="building-place">Dong Zhong Yuan</p><p class="building-description">An alternative staircase connects the route after a blocked passage.</p>
-      <dl class="building-metrics"><div><dt>Trajectory</dt><dd>448.9<span> m</span></dd></div><div><dt>Exploration time</dt><dd>939<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>1,771.9<span> m³</span></dd></div></dl>
-      <div class="card-foot"><span>67.5 × 60.5 × 9.3 m</span><a href="video/building_3_dongzhongyuan.mp4?v=paper-20261213" target="_blank" rel="noopener" aria-label="Open Building 3 full-resolution video">Open video ↗</a></div></div>
-    </article><article class="experiment building-card" aria-labelledby="building-4">
-      <div class="card-heading"><h3 id="building-4"><span class="building-number">04</span>Building 4</h3><span class="floor-tag">2 floors</span></div>
-      <div class="video-player">
-      <video playsinline preload="none" poster="assets/building_2_dongxiayuan.jpg?v=paper-20261213" data-src="video/preview/building_2_dongxiayuan.mp4?v=paper-20261213" data-hd-src="video/building_2_dongxiayuan.mp4?v=paper-20261213" aria-label="Building 4 exploration"></video>
-      <button class="video-start" type="button" aria-label="Play Building 4 exploration"><span class="play-icon" aria-hidden="true">▶</span><span>Play video</span></button>
-    </div>
-    <div class="video-feedback" hidden><span class="video-message" role="status" aria-live="polite"></span><button class="video-retry" type="button" hidden>Retry</button></div>
-      <div class="card-body"><p class="building-place">Dong Xia Yuan</p><p class="building-description">Ascending and descending transitions across a large two-floor layout.</p>
-      <dl class="building-metrics"><div><dt>Trajectory</dt><dd>553.8<span> m</span></dd></div><div><dt>Exploration time</dt><dd>1,165<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>2,395.8<span> m³</span></dd></div></dl>
-      <div class="card-foot"><span>87.4 × 50.6 × 7.3 m</span><a href="video/building_2_dongxiayuan.mp4?v=paper-20261213" target="_blank" rel="noopener" aria-label="Open Building 4 full-resolution video">Open video ↗</a></div></div>
-    </article><article class="experiment building-card" aria-labelledby="building-5">
-      <div class="card-heading"><h3 id="building-5"><span class="building-number">05</span>Building 5</h3><span class="floor-tag">2 floors</span></div>
-      <div class="video-player">
-      <video playsinline preload="none" poster="assets/building_1_chenruiqiu.jpg?v=paper-20261213" data-src="video/preview/building_1_chenruiqiu.mp4?v=paper-20261213" data-hd-src="video/building_1_chenruiqiu.mp4?v=paper-20261213" aria-label="Building 5 exploration"></video>
-      <button class="video-start" type="button" aria-label="Play Building 5 exploration"><span class="play-icon" aria-hidden="true">▶</span><span>Play video</span></button>
-    </div>
-    <div class="video-feedback" hidden><span class="video-message" role="status" aria-live="polite"></span><button class="video-retry" type="button" hidden>Retry</button></div>
-      <div class="card-body"><p class="building-place">Chen Rui Qiu Building</p><p class="building-description">Extended exploration over a 103.0 m × 84.7 m horizontal footprint.</p>
-      <dl class="building-metrics"><div><dt>Trajectory</dt><dd>583.7<span> m</span></dd></div><div><dt>Exploration time</dt><dd>1,191<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>2,473.6<span> m³</span></dd></div></dl>
-      <div class="card-foot"><span>103.0 × 84.7 × 9.1 m</span><a href="video/building_1_chenruiqiu.mp4?v=paper-20261213" target="_blank" rel="noopener" aria-label="Open Building 5 full-resolution video">Open video ↗</a></div></div>
-    </article><article class="experiment building-card" aria-labelledby="building-6">
-      <div class="card-heading"><h3 id="building-6"><span class="building-number">06</span>Building 6</h3><span class="floor-tag">2 floors</span></div>
-      <div class="video-player">
-      <video playsinline preload="none" poster="assets/building_5_puyuan.jpg?v=paper-20261213" data-src="video/preview/building_5_puyuan.mp4?v=paper-20261213" data-hd-src="video/building_5_puyuan.mp4?v=paper-20261213" aria-label="Building 6 exploration"></video>
-      <button class="video-start" type="button" aria-label="Play Building 6 exploration"><span class="play-icon" aria-hidden="true">▶</span><span>Play video</span></button>
-    </div>
-    <div class="video-feedback" hidden><span class="video-message" role="status" aria-live="polite"></span><button class="video-retry" type="button" hidden>Retry</button></div>
-      <div class="card-body"><p class="building-place">Pu Yuan</p><p class="building-description">From the lower floor, up the stairs, and through the upper floor.</p>
-      <dl class="building-metrics"><div><dt>Trajectory</dt><dd>192.2<span> m</span></dd></div><div><dt>Exploration time</dt><dd>383<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>785.6<span> m³</span></dd></div></dl>
-      <div class="card-foot"><span>46.3 × 18.8 × 7.6 m</span><a href="video/building_5_puyuan.mp4?v=paper-20261213" target="_blank" rel="noopener" aria-label="Open Building 6 full-resolution video">Open video ↗</a></div></div>
-    </article></div>
-    </section>
-    <section class="rescue-section" id="rescue" aria-labelledby="rescue-title"><div class="container section">
-      <div class="section-heading"><div><p class="eyebrow">04 / Search &amp; rescue</p><h2 id="rescue-title">Explore. Observe. Find.</h2></div><p class="section-description">Vision-assisted search and rescue in a multi-level rubble environment.</p></div>
-      <p class="rescue-copy">The robot explores staircases, rough terrain, and narrow corridors while searching for a designated victim target. Once the target enters the field of view, visual detections guide subsequent search and approach maneuvers.</p>
-      <figure class="experiment rescue-film"><div class="video-player">
-      <video playsinline preload="none" poster="assets/rescue.jpg?v=paper-20261213" data-src="video/lanweilou_final5_20MB_original_resolution.mp4?v=paper-20261213" data-hd-src="video/lanweilou_final5_20MB_original_resolution.mp4?v=paper-20261213" aria-label="vision-assisted search and rescue"></video>
-      <button class="video-start" type="button" aria-label="Play vision-assisted search and rescue"><span class="play-icon" aria-hidden="true">▶</span><span>Play video</span></button>
-    </div>
-    <div class="video-feedback" hidden><span class="video-message" role="status" aria-live="polite"></span><button class="video-retry" type="button" hidden>Retry</button></div><figcaption><span>Vision-assisted search and rescue · Multi-level rubble environment</span><a href="video/lanweilou_final5_20MB_original_resolution.mp4" target="_blank" rel="noopener">Open video ↗</a></figcaption></figure>
-    </div></section>
-  </main>
-  <footer class="container site-footer"><div><a class="footer-brand" href="#main">Quad-Explorer</a><p>Shanghai Jiao Tong University</p></div><a href="https://github.com/zhechen003/Quad-Explorer" target="_blank" rel="noopener">Project repository ↗</a></footer>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav aria-label="Main navigation" class="container navigation">
+<a class="wordmark" href="#main"><svg aria-hidden="true" class="brand-mark" fill="none" viewbox="0 0 28 28"><path d="m14 2 11 6.5v11L14 26 3 19.5v-11L14 2Z" stroke="currentColor" stroke-width="1.6"></path><path d="m3 8.5 11 6.4 11-6.4M14 15v11M8.5 5.2l11 6.4v10.7" stroke="currentColor" stroke-width="1.6"></path></svg>Quad-Explorer</a>
+<div class="nav-links"><a href="#overview">Abstract</a><a href="#method">Method</a><a href="#experiments">Experiments</a><a href="#rescue">Search &amp; rescue</a></div>
+</nav></header>
+<main id="main">
+<section aria-labelledby="project-title" class="hero container">
+
+<h1 id="project-title"><span class="project-name">Quad-Explorer<span class="title-colon">:</span></span><span class="project-subtitle">A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments</span></h1>
+<div aria-label="Project resources" class="resource-links">
+<span aria-disabled="true" class="resource-link resource-pending">arXiv <span class="pending-note">Coming soon</span></span>
+<a class="resource-link" href="https://github.com/zhechen003/Quad-Explorer" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.05c-3.06.66-3.71-1.3-3.71-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.19 3.2.91.1-.71.38-1.2.7-1.47-2.45-.28-5.03-1.23-5.03-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.13A10.5 10.5 0 0 1 12 6.3c.93 0 1.87.13 2.75.37 2.09-1.42 3.01-1.13 3.01-1.13.6 1.52.23 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.22-2.58 5.16-5.04 5.43.4.34.75 1.01.75 2.04v3.03c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"></path></svg>GitHub <span aria-hidden="true">↗</span></a>
+<span aria-disabled="true" class="resource-link resource-pending">Bilibili <span class="pending-note">Coming soon</span></span>
+</div>
+<p class="authors"><span>Zhe Chen</span><span>Han Zheng</span><span>Yifan Zhang</span><span>Yudong Huang</span><span>Ming Yang</span><span>Tong Qin</span></p>
+<p class="affiliation"> Shanghai Jiao Tong University <span class="affiliation-divider">/</span> Shanghai, China</p>
+
+<figure aria-label="Quad-Explorer project overview video" class="experiment main-film">
+<div class="video-player">
+<video aria-label="Quad-Explorer project overview" data-hd-src="video/Quad-Explorer_v5_50MB_original_resolution.mp4?v=paper-20261213" data-src="video/Quad-Explorer_v5_50MB_original_resolution.mp4?v=paper-20261213" playsinline="" poster="assets/overview.jpg?v=paper-20261213" preload="none"></video>
+<button aria-label="Play Quad-Explorer project overview" class="video-start" type="button"><span aria-hidden="true" class="play-icon">▶</span><span>Play video</span></button>
+</div>
+<div class="video-feedback" hidden=""><span aria-live="polite" class="video-message" role="status"></span><button class="video-retry" hidden="" type="button">Retry</button></div>
+
+</figure>
+
+</section>
+<section aria-labelledby="overview-title" class="overview container section" id="overview"><h2 id="overview-title">Abstract</h2><p class="abstract-copy">Autonomous 3D exploration is a fundamental capability for robots performing search-and-rescue operations in unknown and complex environments. The superior terrain adaptability of quadruped robots makes them particularly promising for such applications. However, exploiting their locomotion capabilities for autonomous exploration requires identifying traversable and reachable terrain from incomplete observations and coordinating exploration across different elevations. In this work, we present Quad-Explorer, a voxel-centric autonomous 3D exploration system for quadruped robots. We introduce a terrain-aware voxel mapping method that integrates environmental geometry, terrain traversability, and reachability into a shared 3D voxel map. Building upon this representation, we propose a reachability-guided global exploration planning method that employs dual-source frontier generation and working-band-guided task scheduling to coordinate the discovery of unknown terrain, further observation of partially observed terrain, and exploration across different elevations. Extensive simulations and real-world experiments demonstrate the effectiveness and robustness of Quad-Explorer, as well as its potential for autonomous search-and-rescue operations in complex unknown environments.</p></section>
+<section aria-labelledby="method-title" class="method-section" id="method"><div class="container section">
+<div class="section-heading"><div><h2 id="method-title">System Overview</h2></div></div>
+<figure class="pipeline"><a aria-label="Open full-size system pipeline diagram" href="assets/pipeline.jpg" rel="noopener" target="_blank"><img alt="Quad-Explorer system pipeline: LiDAR and odometry feed terrain-aware voxel mapping, followed by reachability-guided global exploration planning and local motion execution." height="2411" loading="lazy" src="assets/pipeline.jpg" width="7144"/></a></figure>
+
+</div></section>
+<section aria-labelledby="experiments-title" class="experiments container section" id="experiments">
+<div class="section-heading"><div><h2 id="experiments-title">Real-World Exploration</h2></div></div>
+<div class="experiment-settings"><dl class="settings-grid"><div><dt>Robot</dt><dd>Unitree Go2-W</dd></div><div><dt>Onboard computer</dt><dd>Jetson Orin NX · 16 GB</dd></div><div><dt>LiDAR</dt><dd>Livox MID-360S</dd></div></dl></div>
+<div class="video-grid"><article aria-labelledby="building-1" class="experiment building-card">
+<div class="card-heading"><h3 id="building-1">Building 1</h3><span class="floor-tag">3 floors</span></div>
+<div class="video-player">
+<video aria-label="Building 1 exploration" data-hd-src="video/building_4_longbinlou.mp4?v=paper-20261213" data-src="video/preview/building_4_longbinlou.mp4?v=paper-20261213" playsinline="" poster="assets/building_4_longbinlou.jpg?v=paper-20261213" preload="none"></video>
+<button aria-label="Play Building 1 exploration" class="video-start" type="button"><span aria-hidden="true" class="play-icon">▶</span><span>Play video</span></button>
+</div>
+<div class="video-feedback" hidden=""><span aria-live="polite" class="video-message" role="status"></span><button class="video-retry" hidden="" type="button">Retry</button></div>
+<div class="card-body">
+<dl class="building-metrics"><div><dt>Trajectory</dt><dd>1,277.8<span> m</span></dd></div><div><dt>Exploration time</dt><dd>2,424<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>7,098.9<span> m³</span></dd></div></dl>
+<div class="card-foot"><span>73.2 × 66.2 × 13.2 m</span><a aria-label="Open Building 1 full-resolution video" href="video/building_4_longbinlou.mp4?v=paper-20261213" rel="noopener" target="_blank">Open video ↗</a></div></div>
+</article><article aria-labelledby="building-2" class="experiment building-card">
+<div class="card-heading"><h3 id="building-2">Building 2</h3><span class="floor-tag">3 floors</span></div>
+<div class="video-player">
+<video aria-label="Building 2 exploration" data-hd-src="video/building_6_xiayuan.mp4?v=paper-20261213" data-src="video/preview/building_6_xiayuan.mp4?v=paper-20261213" playsinline="" poster="assets/building_6_xiayuan.jpg?v=paper-20261213" preload="none"></video>
+<button aria-label="Play Building 2 exploration" class="video-start" type="button"><span aria-hidden="true" class="play-icon">▶</span><span>Play video</span></button>
+</div>
+<div class="video-feedback" hidden=""><span aria-live="polite" class="video-message" role="status"></span><button class="video-retry" hidden="" type="button">Retry</button></div>
+<div class="card-body">
+<dl class="building-metrics"><div><dt>Trajectory</dt><dd>896.0<span> m</span></dd></div><div><dt>Exploration time</dt><dd>1,629<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>4,390.5<span> m³</span></dd></div></dl>
+<div class="card-foot"><span>59.7 × 58.5 × 11.0 m</span><a aria-label="Open Building 2 full-resolution video" href="video/building_6_xiayuan.mp4?v=paper-20261213" rel="noopener" target="_blank">Open video ↗</a></div></div>
+</article><article aria-labelledby="building-3" class="experiment building-card">
+<div class="card-heading"><h3 id="building-3">Building 3</h3><span class="floor-tag">3 floors</span></div>
+<div class="video-player">
+<video aria-label="Building 3 exploration" data-hd-src="video/building_3_dongzhongyuan.mp4?v=paper-20261213" data-src="video/preview/building_3_dongzhongyuan.mp4?v=paper-20261213" playsinline="" poster="assets/building_3_dongzhongyuan.jpg?v=paper-20261213" preload="none"></video>
+<button aria-label="Play Building 3 exploration" class="video-start" type="button"><span aria-hidden="true" class="play-icon">▶</span><span>Play video</span></button>
+</div>
+<div class="video-feedback" hidden=""><span aria-live="polite" class="video-message" role="status"></span><button class="video-retry" hidden="" type="button">Retry</button></div>
+<div class="card-body">
+<dl class="building-metrics"><div><dt>Trajectory</dt><dd>448.9<span> m</span></dd></div><div><dt>Exploration time</dt><dd>939<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>1,771.9<span> m³</span></dd></div></dl>
+<div class="card-foot"><span>67.5 × 60.5 × 9.3 m</span><a aria-label="Open Building 3 full-resolution video" href="video/building_3_dongzhongyuan.mp4?v=paper-20261213" rel="noopener" target="_blank">Open video ↗</a></div></div>
+</article><article aria-labelledby="building-4" class="experiment building-card">
+<div class="card-heading"><h3 id="building-4">Building 4</h3><span class="floor-tag">2 floors</span></div>
+<div class="video-player">
+<video aria-label="Building 4 exploration" data-hd-src="video/building_2_dongxiayuan.mp4?v=paper-20261213" data-src="video/preview/building_2_dongxiayuan.mp4?v=paper-20261213" playsinline="" poster="assets/building_2_dongxiayuan.jpg?v=paper-20261213" preload="none"></video>
+<button aria-label="Play Building 4 exploration" class="video-start" type="button"><span aria-hidden="true" class="play-icon">▶</span><span>Play video</span></button>
+</div>
+<div class="video-feedback" hidden=""><span aria-live="polite" class="video-message" role="status"></span><button class="video-retry" hidden="" type="button">Retry</button></div>
+<div class="card-body">
+<dl class="building-metrics"><div><dt>Trajectory</dt><dd>553.8<span> m</span></dd></div><div><dt>Exploration time</dt><dd>1,165<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>2,395.8<span> m³</span></dd></div></dl>
+<div class="card-foot"><span>87.4 × 50.6 × 7.3 m</span><a aria-label="Open Building 4 full-resolution video" href="video/building_2_dongxiayuan.mp4?v=paper-20261213" rel="noopener" target="_blank">Open video ↗</a></div></div>
+</article><article aria-labelledby="building-5" class="experiment building-card">
+<div class="card-heading"><h3 id="building-5">Building 5</h3><span class="floor-tag">2 floors</span></div>
+<div class="video-player">
+<video aria-label="Building 5 exploration" data-hd-src="video/building_1_chenruiqiu.mp4?v=paper-20261213" data-src="video/preview/building_1_chenruiqiu.mp4?v=paper-20261213" playsinline="" poster="assets/building_1_chenruiqiu.jpg?v=paper-20261213" preload="none"></video>
+<button aria-label="Play Building 5 exploration" class="video-start" type="button"><span aria-hidden="true" class="play-icon">▶</span><span>Play video</span></button>
+</div>
+<div class="video-feedback" hidden=""><span aria-live="polite" class="video-message" role="status"></span><button class="video-retry" hidden="" type="button">Retry</button></div>
+<div class="card-body">
+<dl class="building-metrics"><div><dt>Trajectory</dt><dd>583.7<span> m</span></dd></div><div><dt>Exploration time</dt><dd>1,191<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>2,473.6<span> m³</span></dd></div></dl>
+<div class="card-foot"><span>103.0 × 84.7 × 9.1 m</span><a aria-label="Open Building 5 full-resolution video" href="video/building_1_chenruiqiu.mp4?v=paper-20261213" rel="noopener" target="_blank">Open video ↗</a></div></div>
+</article><article aria-labelledby="building-6" class="experiment building-card">
+<div class="card-heading"><h3 id="building-6">Building 6</h3><span class="floor-tag">2 floors</span></div>
+<div class="video-player">
+<video aria-label="Building 6 exploration" data-hd-src="video/building_5_puyuan.mp4?v=paper-20261213" data-src="video/preview/building_5_puyuan.mp4?v=paper-20261213" playsinline="" poster="assets/building_5_puyuan.jpg?v=paper-20261213" preload="none"></video>
+<button aria-label="Play Building 6 exploration" class="video-start" type="button"><span aria-hidden="true" class="play-icon">▶</span><span>Play video</span></button>
+</div>
+<div class="video-feedback" hidden=""><span aria-live="polite" class="video-message" role="status"></span><button class="video-retry" hidden="" type="button">Retry</button></div>
+<div class="card-body">
+<dl class="building-metrics"><div><dt>Trajectory</dt><dd>192.2<span> m</span></dd></div><div><dt>Exploration time</dt><dd>383<span> s</span></dd></div><div><dt>Occupied volume</dt><dd>785.6<span> m³</span></dd></div></dl>
+<div class="card-foot"><span>46.3 × 18.8 × 7.6 m</span><a aria-label="Open Building 6 full-resolution video" href="video/building_5_puyuan.mp4?v=paper-20261213" rel="noopener" target="_blank">Open video ↗</a></div></div>
+</article></div>
+</section>
+<section aria-labelledby="rescue-title" class="rescue-section" id="rescue"><div class="container section">
+<div class="section-heading"><div><h2 id="rescue-title">Vision-Assisted Search and Rescue</h2></div></div>
+
+<figure class="experiment rescue-film"><div class="video-player">
+<video aria-label="vision-assisted search and rescue" data-hd-src="video/lanweilou_final5_20MB_original_resolution.mp4?v=paper-20261213" data-src="video/lanweilou_final5_20MB_original_resolution.mp4?v=paper-20261213" playsinline="" poster="assets/rescue.jpg?v=paper-20261213" preload="none"></video>
+<button aria-label="Play vision-assisted search and rescue" class="video-start" type="button"><span aria-hidden="true" class="play-icon">▶</span><span>Play video</span></button>
+</div>
+<div class="video-feedback" hidden=""><span aria-live="polite" class="video-message" role="status"></span><button class="video-retry" hidden="" type="button">Retry</button></div></figure>
+</div></section>
+</main>
+<footer class="container site-footer"><div><a class="footer-brand" href="#main">Quad-Explorer</a></div><a href="https://github.com/zhechen003/Quad-Explorer" rel="noopener" target="_blank">Project repository ↗</a></footer>
 </body>
 </html>

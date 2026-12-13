@@ -94,3 +94,11 @@
 - 发布分批记录：Add vision-assisted search and rescue film；该批文件已通过上列本地播放/媒体验证，随对应日志提交到网站准备分支，待全部媒体推送后统一发布。
 
 - 发布与线上验证：已分批推送全部修改媒体，并将网站准备分支快进到 main；部署源提交 87852def5b4473e4b64e37bce8b065776b80a85b，GitHub Pages 工作流 https://github.com/zhechen003/Quad-Explorer/actions/runs/49112264328 成功。公开地址 https://zhechen003.github.io/Quad-Explorer/ 。线上1440/768/390像素布局、六位作者、资源标签、楼号顺序、全部图片、锚点、八段视频实际播放、自动单视频播放、全屏高清切换全部通过，浏览器未记录网页异常或HTTP失败；截图及结果存上述 QA 目录 live/。补充的 Python urllib 逐文件远端字节/哈希抽查因 SSL EOF 握手失败未完成，不计为通过；本地完整媒体验证与公开浏览器播放验证已通过。GitHub 查询工具第一次使用的参数名不符，改用 repo_full_name/commit_sha 后成功读取部署结果。最终保留已发布网站、全部制作/验证记录和本条日志；未进行新的机器人实验。
+
+
+## 2026-12-13 — 网站改用论文 Abstract、删除说明文字并放大字体
+
+- 目的与实际修改：按用户反馈，删除原 The idea 区全部文案并替换为最新预印本 main.tex 的完整 Abstract 原文；导航同步为 Abstract。删除各 section 的编号小标题、说明段落、方法步骤补充说明、视频/流程图图注、统计宣传栏、搜救补充描述及六栋楼的场地名称和描述；删除作者上标及相应脚注，保留作者和单位。保留必要实验数据、资源状态及操作按钮。
+- 可读性：保留网页文字在1920×1080下至少20 CSS px，Abstract为24px、作者24px、章节标题48px、建筑标题与实验数值30px。页面最大宽度1536px；探索视频从双列改为每行一个大幅播放器，使既有视频内侧栏随画面放大。手机端保留16px以上操作文字和20px摘要，数据改为单列。视频源文件和既有剪辑未修改，沿用现有播放器。
+- 已执行验证：原文逐字对比确认 Abstract 与预印本完全一致；已删除区块/图注/建筑名称元素数量为0。1920×1080实测保留网页文字无小于20px项、视频宽1534px、单列；1920/1440/390px均无横向溢出，图片加载、Abstract导航及实际视频播放通过，无网页异常。已目视查看1920×1080摘要及建筑视频截图；git diff --check通过。初次HTML写出多一个末尾空行，检查提示后已修正并复查通过。未重跑媒体解码或机器人测试，因本批仅改HTML/CSS。
+- 产物与保留：制作脚本、check.cjs、verification.json及页面截图存SSD /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/abstract-readable-20261213/；网站仓库 /home/ubuntu/ssd1/boundary_map_artifacts/workspaces/Quad-Explorer/。保留本批修改和日志，发布结果随后补记。
