@@ -102,3 +102,5 @@
 - 可读性：保留网页文字在1920×1080下至少20 CSS px，Abstract为24px、作者24px、章节标题48px、建筑标题与实验数值30px。页面最大宽度1536px；探索视频从双列改为每行一个大幅播放器，使既有视频内侧栏随画面放大。手机端保留16px以上操作文字和20px摘要，数据改为单列。视频源文件和既有剪辑未修改，沿用现有播放器。
 - 已执行验证：原文逐字对比确认 Abstract 与预印本完全一致；已删除区块/图注/建筑名称元素数量为0。1920×1080实测保留网页文字无小于20px项、视频宽1534px、单列；1920/1440/390px均无横向溢出，图片加载、Abstract导航及实际视频播放通过，无网页异常。已目视查看1920×1080摘要及建筑视频截图；git diff --check通过。初次HTML写出多一个末尾空行，检查提示后已修正并复查通过。未重跑媒体解码或机器人测试，因本批仅改HTML/CSS。
 - 产物与保留：制作脚本、check.cjs、verification.json及页面截图存SSD /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/abstract-readable-20261213/；网站仓库 /home/ubuntu/ssd1/boundary_map_artifacts/workspaces/Quad-Explorer/。保留本批修改和日志，发布结果随后补记。
+
+- 已发布并验证：网站提交7bf9e830d2d19f8d2e41cf349adb07ded7ed3466，Pages工作流 https://github.com/zhechen003/Quad-Explorer/actions/runs/49113078925 成功；公开页面1920/1440/390px摘要原文、说明/建筑名称移除、至少20px桌面网页文字、单列大视频、图片、导航和实际播放全部通过，结果与截图存同目录live/。保留已发布修改及本日志。
