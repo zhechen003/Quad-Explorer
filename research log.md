@@ -76,3 +76,5 @@
 - 已执行验证：桌面1440、平板768、手机390像素浏览器检查通过，无横向溢出；作者、资源标签、论文楼号顺序、全部图片、锚点导航、八段视频实际播放、单视频播放及全屏切换2560/1280像素通过，最终无网页异常或HTTP失败。JavaScript语法与 git diff --check 通过。六栋楼高清及预览共12个视频完整解码通过，分辨率、帧数、帧率、时长与源片核对通过，12份音频流SHA256与源片一致；六个28秒抽帧的静态面板像素误差检查通过，已目视检查六栋楼合图及桌面/手机页面。主视频和搜救文件复制前后SHA256一致。
 - 过程与未验证项：首轮只替换标题的临时编码已被最终从原母版重绘的版本替代；素材仍在改写时启动的首轮浏览器播放检查有一次45秒超时，待最终编码全部完成后重跑全部八段实际播放通过。未逐帧人工审查、全程审听或执行机器人/ROS/仿真测试；本次是网站与既有录像编辑，不代表新实机实验。
 - 位置与保留：实际网站仓库 /home/ubuntu/ssd1/boundary_map_artifacts/workspaces/Quad-Explorer/，静态内容 website/；制作脚本、原设计复用记录、面板、抽帧、桌面/手机截图及 page-verification.json / media-verification.json / sidebar-render-results.json 均保存在 SSD /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/redesign-20261213/。保留本批修改和产物，公开网站部署待完成后补记。
+
+- 发布分批记录：Update Building 1 video sidebar to match paper；该批文件已通过上列本地播放/媒体验证，随对应日志提交到网站准备分支，待全部媒体推送后统一发布。
