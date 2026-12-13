@@ -113,3 +113,11 @@
 - 产物与保留：定向布局检查及截图存SSD /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/compact-videos-20261213/；保留本批修改和日志，部署随后补记。
 
 - 发布完成：提交af15271e5a6b701cd620b4d5d24c265821411a12，Pages工作流 https://github.com/zhechen003/Quad-Explorer/actions/runs/49113497108 成功；线上1920/1440/390px定向布局复测全部通过，尺寸/双栏/手机单栏与本地一致，无横向溢出；保留已发布版本，线上截图及verification.json存同目录live/。
+
+
+## 2026-12-13 — 修复视觉搜救视频只有播放时间推进、画面不动
+
+- 问题复现与原因：用户指定输入 website/video/lanweilou_final5_20MB_original_resolution.mp4。该文件SHA256与网站原引用文件完全一致（7e5446f1f8bc3433a0b0c3f01d4251495b0f63ce0e69e2e623bf88be3fbc6db4），实际编码HEVC/AAC。Chrome复现播放时间3.0166秒、readyState=4，但videoWidth=0、totalVideoFrames=0、webkitDecodedFrameCount=0，确实没有解码画面。此前只检验时间推进的测试不足以覆盖这个故障，不将其当作画面正常的证据。
+- 修改：直接从用户指定原文件转为H.264/yuv420p网页版本 website/video/lanweilou_final5_web_h264.mp4，保留2560×1080、30fps、4351帧及原AAC音轨，启用faststart；输出28651263字节。只将搜救播放器的行内和全屏URL改为新文件，并加新版本参数；原输入及其既有网页副本、其他视频、布局、播放器脚本不改。
+- 验证：新文件完整解码无错误，分辨率/帧率/帧数与源文件完全一致，视频轨时长145.033333秒一致，AAC流SHA256一致；git diff --check通过。Chrome真实播放到25.179和27.196秒，解码帧数765→820，宽高2560×1080，两时刻画面像素SHA256不同，证明画面持续更新。初次用seek截帧在本地简单HTTP服务器中回到了片头，已改为快放推进至25秒再恢复原速，最终截图时间和场景检查通过。
+- 产物与保留：输入不覆盖，新网页文件在SSD网站仓库；before.json、media-verification.json、motion-verification.json、两帧截图及定向检查脚本保存 /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/rescue-playback-20261213/。保留本次修改与日志，线上发布随后补记；没有机器人/仿真测试或新搜救实验。
