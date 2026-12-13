@@ -86,3 +86,5 @@
 - 发布分批记录：Update Building 4 video sidebar to match paper；该批文件已通过上列本地播放/媒体验证，随对应日志提交到网站准备分支，待全部媒体推送后统一发布。
 
 - 发布分批记录：Update Building 5 video sidebar to match paper；该批文件已通过上列本地播放/媒体验证，随对应日志提交到网站准备分支，待全部媒体推送后统一发布。
+
+- 发布分批记录：Update Building 6 video sidebar to match paper；该批文件已通过上列本地播放/媒体验证，随对应日志提交到网站准备分支，待全部媒体推送后统一发布。
