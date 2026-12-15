@@ -123,3 +123,10 @@
 - 产物与保留：输入不覆盖，新网页文件在SSD网站仓库；before.json、media-verification.json、motion-verification.json、两帧截图及定向检查脚本保存 /home/ubuntu/ssd1/boundary_map_artifacts/website_qa/Quad-Explorer/rescue-playback-20261213/。保留本次修改与日志，线上发布随后补记；没有机器人/仿真测试或新搜救实验。
 
 - 已发布并验证：提交426783481a59e9ec2d544c0d1c4ce7cd1c6a65d7，Pages工作流 https://github.com/zhechen003/Quad-Explorer/actions/runs/49114523406 成功。公开页面搜救播放器已实际请求新H.264文件；25.194→27.213秒解码帧772→821，视频宽高2560×1080，两帧画面像素哈希不同且无网页异常，证实线上画面持续变化。结果与两帧截图保存在同目录live/；保留已发布修复。
+
+
+## 2026-12-15 — 更新项目网站 arXiv 链接
+
+- 修改：按用户提供的 https://arxiv.org/abs/2612.20830，将标题下 arXiv Coming soon 占位标签改为可点击链接，沿用现有资源按钮样式并在新标签页打开；README同步链接状态，Bilibili保留Coming soon。
+- 验证：已打开arXiv页面核对论文标题及作者；定向HTML检查确认链接地址、可点击状态、新标签页属性及唯一剩余的待发布标签，git diff --check通过。仅链接/文档修改，没有运行代码、视频或机器人测试。
+- 保留：保留本批修改和日志；发布后补记线上结果。
