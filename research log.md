@@ -132,3 +132,10 @@
 - 保留：保留本批修改和日志；发布后补记线上结果。
 
 - 发布结果：提交36c299742eb01ccb79aef9bd3e3fdecda230420c，Pages工作流 https://github.com/zhechen003/Quad-Explorer/actions/runs/49521093773 成功。Web读取工具无法访问带版本参数的项目页，改用curl读取公开页面并定向解析HTML，已确认arXiv按钮实际指向用户提供的论文链接且不再显示Coming soon。保留已发布修改。
+
+
+## 2026-12-15 — 更新项目网站 Bilibili 视频链接
+
+- 修改：按用户提供的视频BV1RXC1z1EBt，将标题下Bilibili Coming soon占位标签替换为可点击链接 https://www.bilibili.com/video/BV1RXC1z1EBt/ ，省去分享URL的追踪参数，沿用资源按钮样式并在新标签页打开；README同步状态。
+- 验证：定向HTML检查确认Bilibili链接、按钮文字及新标签页属性，arXiv链接保留，无待发布标签；git diff --check通过。Web读取工具无法访问B站页面，未声称已核验平台内的视频内容；使用用户明确提供的视频地址。仅链接/文档修改，没有运行代码、媒体或机器人测试。
+- 保留：保留本批修改和日志，发布结果随后补记。
