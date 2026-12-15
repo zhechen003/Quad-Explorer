@@ -130,3 +130,5 @@
 - 修改：按用户提供的 https://arxiv.org/abs/2612.20830，将标题下 arXiv Coming soon 占位标签改为可点击链接，沿用现有资源按钮样式并在新标签页打开；README同步链接状态，Bilibili保留Coming soon。
 - 验证：已打开arXiv页面核对论文标题及作者；定向HTML检查确认链接地址、可点击状态、新标签页属性及唯一剩余的待发布标签，git diff --check通过。仅链接/文档修改，没有运行代码、视频或机器人测试。
 - 保留：保留本批修改和日志；发布后补记线上结果。
+
+- 发布结果：提交36c299742eb01ccb79aef9bd3e3fdecda230420c，Pages工作流 https://github.com/zhechen003/Quad-Explorer/actions/runs/49521093773 成功。Web读取工具无法访问带版本参数的项目页，改用curl读取公开页面并定向解析HTML，已确认arXiv按钮实际指向用户提供的论文链接且不再显示Coming soon。保留已发布修改。
